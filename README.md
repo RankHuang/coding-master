@@ -1,5 +1,6 @@
 # coding-master
 coding要求集合
+编码任务遵循[编码工作要求](AGENTS.md)。
 
 ## 本地编码技能
 
